@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca de Ensueños</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Biblioteca de Ensueños</div>
+        <nav>
+            <a href="#registro" id="navRegistro">Registro/Login</a>
+            <a href="#premium">Premium</a>
+            <a href="#historias">Historias</a>
+            <a href="#recompensa">Recompensa diaria</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Bienvenido a la Biblioteca de Ensueños</h1>
+        <p>Explora historias, gana recompensas y disfruta contenido Premium.</p>
+    </section>
+
+    <section id="registro" class="card-section">
+        <h2>Registro / Login</h2>
+        <form id="userForm">
+            <input type="text" placeholder="Nombre de usuario" id="username" required>
+            <input type="password" placeholder="Contraseña" id="password" required>
+            <button type="submit" id="registerBtn">Registrarse</button>
+            <button type="button" id="loginBtn">Iniciar sesión</button>
+        </form>
+        <p id="userMsg"></p>
+    </section>
+
+    <section id="premium" class="card-section">
+        <h2>Contenido Premium</h2>
+        <p>Suscríbete para acceder a historias exclusivas y beneficios especiales.</p>
+        <button id="suscribirseBtn">Suscribirse</button>
+        <p id="premiumMsg"></p>
+    </section>
+
+    <section id="historias" class="card-section">
+        <h2>Historias</h2>
+        <div id="historiasLista"></div>
+    </section>
+
+    <section id="recompensa" class="card-section">
+        <h2>Recompensa diaria</h2>
+        <p>Haz clic en el botón para recibir tu recompensa del día:</p>
+        <button id="recompensaBtn">Obtener recompensa</button>
+        <p id="recompensaMsg"></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Biblioteca de Ensueños. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

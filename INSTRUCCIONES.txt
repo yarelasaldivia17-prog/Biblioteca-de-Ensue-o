@@ -1,0 +1,31 @@
+¡Bienvenido a Biblioteca de Ensueños!
+
+Pasos para subir tu web a GitHub Pages:
+
+1. Crear cuenta en GitHub (https://github.com/)
+
+2. Crear un nuevo repositorio:
+   - Nombre: biblioteca-de-ensuenos
+   - Tipo: Public
+   - (Opcional) Inicializa con README
+
+3. Subir archivos:
+   - index.html
+   - style.css
+   - script.js
+   Puedes hacerlo desde la web:
+     a) Abrir el repositorio
+     b) Click en "Add file" → "Upload files"
+     c) Arrastrar los 3 archivos
+     d) Click en "Commit changes"
+
+4. Activar GitHub Pages:
+   - Ir a Settings → Pages
+   - En Source: seleccionar main branch y /root
+   - Click en Save
+
+5. GitHub generará un link público:
+   https://TUUSUARIO.github.io/biblioteca-de-ensuenos/
+   (Reemplaza TUUSUARIO con tu nombre de usuario)
+
+6. Abre el link en cualquier navegador. Tu web estará en línea y lista para usar.
